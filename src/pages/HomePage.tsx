@@ -7,7 +7,6 @@ import { ShoppingCard } from '../components/ui/ShoppingCard';
 import { attractions } from '../data/attractions';
 import { shoppingPlaces, type ShoppingPlace } from '../data/shopping';
 import { Button } from '../components/ui/button';
-import { VisitCounter } from '../components/ui/VisitCounter';
 import { type Attraction } from '../data/attractions';
 
 export const HomePage = () => {
@@ -224,7 +223,6 @@ export const HomePage = () => {
                     </Link>
                 </div>
             </section>
-            <VisitCounter />
         </div>
     );
 };
