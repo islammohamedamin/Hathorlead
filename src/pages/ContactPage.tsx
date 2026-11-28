@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import emailjs from '@emailjs/browser';
-import { Mail, Phone, MapPin, Send, MessageSquare, Loader2, CheckCircle, AlertCircle } from 'lucide-react';
+import { Phone, MapPin, Send, MessageSquare, Loader2, CheckCircle, AlertCircle } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { Button } from '../components/ui/button';
 import { MapComponent } from '../components/ui/MapComponent';
@@ -307,19 +307,8 @@ export const ContactPage = () => {
                                         <Phone className="w-6 h-6 text-primary" />
                                     </div>
                                     <div>
-                                        <h3 className="font-semibold text-foreground mb-1">Phone</h3>
+                                        <h3 className="font-semibold text-foreground mb-1">Phone / WhatsApp</h3>
                                         <p className="text-muted-foreground" dir="ltr">{translate('contact.info.phone')}</p>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start gap-4 p-4 rounded-xl bg-accent/50 hover:bg-accent 
-                                transition-colors cursor-pointer">
-                                    <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-                                        <Mail className="w-6 h-6 text-primary" />
-                                    </div>
-                                    <div>
-                                        <h3 className="font-semibold text-foreground mb-1">Email</h3>
-                                        <p className="text-muted-foreground">{translate('contact.info.email')}</p>
                                     </div>
                                 </div>
                             </div>

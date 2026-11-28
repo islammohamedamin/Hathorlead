@@ -518,16 +518,11 @@ export const translations: Translations = {
         zh: '埃及阿斯旺',
     },
     'contact.info.phone': {
-        en: '+20 97 123 4567',
-        ar: '+20 97 123 4567',
-        zh: '+20 97 123 4567',
+        en: '+20 112 806 0361',
+        ar: '+20 112 806 0361',
+        zh: '+20 112 806 0361',
     },
-    'contact.info.email': {
-        en: 'info@hathor-aswan.com',
-        ar: 'info@hathor-aswan.com',
-        zh: 'info@hathor-aswan.com',
-    },
-    'contact.form.sending': {
+        'contact.form.sending': {
         en: 'Sending...',
         ar: 'جاري الإرسال...',
         zh: '发送中...',

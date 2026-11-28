@@ -29,7 +29,7 @@ export const AttractionsPage = () => {
     };
 
     const handleBook = (attraction: Attraction) => {
-        const whatsAppNumber = '+201234567890';
+        const whatsAppNumber = '+201128060361';
         const message = `Hi, I would like to book a visit to ${attraction.name.en}`;
         window.open(`https://wa.me/${whatsAppNumber}?text=${encodeURIComponent(message)}`, '_blank');
     };

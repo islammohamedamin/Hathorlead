@@ -7,6 +7,7 @@ import { ShoppingCard } from '../components/ui/ShoppingCard';
 import { attractions } from '../data/attractions';
 import { shoppingPlaces, type ShoppingPlace } from '../data/shopping';
 import { Button } from '../components/ui/button';
+import { VisitCounter } from '../components/ui/VisitCounter';
 import { type Attraction } from '../data/attractions';
 
 export const HomePage = () => {
@@ -20,7 +21,7 @@ export const HomePage = () => {
         navigate(`/attractions/${attraction.id}`);
     };
     const handleBook = (attraction: Attraction) => {
-        const whatsAppNumber = '+201234567890';
+        const whatsAppNumber = '+201128060361';
         const message = `Hi, I would like to book a visit to ${attraction.name.en}`;
         window.open(`https://wa.me/${whatsAppNumber}?text=${encodeURIComponent(message)}`, '_blank');
     };
@@ -223,6 +224,7 @@ export const HomePage = () => {
                     </Link>
                 </div>
             </section>
+            <VisitCounter />
         </div>
     );
 };

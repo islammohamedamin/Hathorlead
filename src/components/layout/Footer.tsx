@@ -1,16 +1,9 @@
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Twitter, Youtube, Pyramid, Mail, Phone, MapPin } from 'lucide-react';
+import { Pyramid, Phone, MapPin } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
 
 export const Footer = () => {
     const { translate } = useLanguage();
-
-    const socialLinks = [
-        { icon: Facebook, href: '#', label: 'Facebook' },
-        { icon: Instagram, href: '#', label: 'Instagram' },
-        { icon: Twitter, href: '#', label: 'Twitter' },
-        { icon: Youtube, href: '#', label: 'YouTube' },
-    ];
 
     const quickLinks = [
         { path: '/', label: translate('nav.home') },
@@ -71,11 +64,7 @@ export const Footer = () => {
                             </li>
                             <li className="flex items-center gap-3 text-muted-foreground">
                                 <Phone className="w-5 h-5 text-primary shrink-0" />
-                                <span dir="ltr">{translate('contact.info.phone')}</span>
-                            </li>
-                            <li className="flex items-center gap-3 text-muted-foreground">
-                                <Mail className="w-5 h-5 text-primary shrink-0" />
-                                <span>{translate('contact.info.email')}</span>
+                                <a href="https://wa.me/201128060361" target="_blank" rel="noopener noreferrer" dir="ltr">{translate('contact.info.phone')} (WhatsApp)</a>
                             </li>
                         </ul>
                     </div>
@@ -86,25 +75,6 @@ export const Footer = () => {
                     <p className="text-muted-foreground text-sm text-center md:text-start">
                         {translate('footer.copyright')}
                     </p>
-
-                    {/* Social Links */}
-                    <div className="flex items-center gap-3">
-                        <span className="text-muted-foreground text-sm me-2">
-                            {translate('footer.followUs')}:
-                        </span>
-                        {socialLinks.map((social) => (
-                            <a
-                                key={social.label}
-                                href={social.href}
-                                aria-label={social.label}
-                                className="w-10 h-10 rounded-full bg-accent hover:bg-primary hover:text-primary-foreground
-                           flex items-center justify-center transition-all duration-200
-                           text-muted-foreground"
-                            >
-                                <social.icon className="w-5 h-5" />
-                            </a>
-                        ))}
-                    </div>
                 </div>
             </div>
         </footer>
