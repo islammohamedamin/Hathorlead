@@ -41,7 +41,7 @@ export const HomePage = () => {
                 <div className="absolute inset-0">
                     <img
                         src="https://images.unsplash.com/photo-1539768942893-daf53e448371?w=1920&q=80"
-                        alt="Aswan"
+                        alt="Camel caravan at sunset in the desert near Aswan, Egypt"
                         className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-background" />

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://islammohamedamin.github.io/Hathorlead/sitemap.xml
